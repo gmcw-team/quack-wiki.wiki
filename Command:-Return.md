@@ -1,9 +1,8 @@
 **Syntax**
 ```
 return
-ret
-rtn
 ```
+**Aliases:** ret, rtn
 
 **Description**
 
