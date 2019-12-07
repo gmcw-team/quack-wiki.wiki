@@ -1,4 +1,4 @@
-* [Quack Dialogue System](https://github.com/meseta/quack-wiki/wiki/Quack-Dialogue-System)
+* [Home](https://github.com/meseta/quack-wiki/wiki/Home)
 * Installation
   * [FC Adapter Demo](https://github.com/meseta/quack-wiki/wiki/Quack-Dialogue-System)
 * Useful Links
