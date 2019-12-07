@@ -1,8 +1,8 @@
 **Syntax**
 ```
 pragma <value> <value>
-pgm <value> <value>
 ```
+**Aliases:** pgm
 
 **Description**
 
