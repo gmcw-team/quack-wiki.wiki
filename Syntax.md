@@ -103,3 +103,5 @@ Subscritable values like maps and lists can additionally take another value as i
 ```
 say instances[| get_index(id)]
 ```
+
+Object scope variables are not supported, use a script to access variables in other instances.
