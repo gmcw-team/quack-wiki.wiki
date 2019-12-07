@@ -1,1 +1,1 @@
-Quack uses an [online editor](https://quack.gmcw.dev). For usage instructions, see the [quickstart](https://quack.gmcw.dev/quickstart)
+Quack uses an [online editor](https://quack.gmcw.dev) to write dialogue. The written dialogue is then exported to a file that can be included with a GM project. Future versions of Quack support online loading/updates without needing to download a file. For usage instructions, see the [quickstart](https://quack.gmcw.dev/quickstart)
