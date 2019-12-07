@@ -1,3 +1,9 @@
+**Syntax**
+```
+say <value>
+```
+
+**Description**
 The `say` command can be used to command the dialogue system to show strings, variables, or the return value of functions. Only one value can be used with each say command. Use multiple say commands to catenate values together.
 
 ```
