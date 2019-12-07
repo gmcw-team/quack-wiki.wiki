@@ -3,14 +3,16 @@
 if <condition> {
   <commands>
 }
-
+```
+```
 if <condition> {
   <commands>
 }
 else {
   <commands>
 }
-
+```
+```
 if <condition> {
   <commands>
 }
