@@ -5,6 +5,7 @@
   * [Quack Editor](https://github.com/meseta/quack-wiki/wiki/Quack-Editor)
   * [Syntax](https://github.com/meseta/quack-wiki/wiki/Syntax)
   * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
+  * [Reporting Bugs](https://github.com/meseta/quack-wiki/wiki/Reporting-Bugs)
 * Commands reference
   * [Call](https://github.com/meseta/quack-wiki/wiki/Command:-Call)
   * [Comment](https://github.com/meseta/quack-wiki/wiki/Command:-Comment)
@@ -19,5 +20,7 @@
   * [Set](https://github.com/meseta/quack-wiki/wiki/Command:-Set)
 * Adapters
   * [FC Adapter](https://github.com/meseta/quack-wiki/wiki/FC-Adapter)
+  * [Writing Adapters](https://github.com/meseta/quack-wiki/wiki/Writing-Adapters)
 * Useful Links
   * [Quack Homepage](https://quack.gmcw.dev)
+  * [Quack on YYG Market](https://marketplace.yoyogames.com/publishers/5038/quack)
