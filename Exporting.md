@@ -1,5 +1,5 @@
-The Online Editor can export all the stories and passages of a game in either the compressed .jz format, or the raw .json format.  The GML component can read either. .js is a much smaller file, but may not work on all platforms.
+The Online Editor can export all the stories and passages of a game in either the compressed `.jz` format, or the raw `.json` format.
 
-One exported from the Online Editor, the game can be included in the GameMaker project's Included Files.
+The JZ format is a much smaller file than the JSON format, but may not work on all platforms. It is the recommended format except for HTML5 where JSON should be used instead.
 
-Once added into Included Files, the data can be loaded using the `quack_load()` function.
+Include the JZ or JSON file in your GameMaker project's **Included Files**. Then, use the filename with the `quack_load()` function.
