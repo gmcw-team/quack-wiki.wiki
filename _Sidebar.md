@@ -5,10 +5,11 @@
   * [Quack Editor](https://github.com/meseta/quack-wiki/wiki/Quack-Editor)
   * [Structure](https://github.com/meseta/quack-wiki/wiki/Structure)
   * [Syntax](https://github.com/meseta/quack-wiki/wiki/Syntax)
-  * [State](https://github.com/meseta/quack-wiki/wiki/State)
   * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
-  * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
   * [Reporting Bugs](https://github.com/meseta/quack-wiki/wiki/Reporting-Bugs)
+* Developers
+  * [State](https://github.com/meseta/quack-wiki/wiki/State)
+  * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
 * GML reference
   * [quack_load](https://github.com/meseta/quack-wiki/wiki/quack_load)
   * [quack_start_conversation](https://github.com/meseta/quack-wiki/wiki/quack_start_conversation)
@@ -29,9 +30,8 @@
   * [Return](https://github.com/meseta/quack-wiki/wiki/Command:-Return)
   * [Say](https://github.com/meseta/quack-wiki/wiki/Command:-Say)
   * [Set](https://github.com/meseta/quack-wiki/wiki/Command:-Set)
-* Adapters
+* Adapters reference
   * [FC Adapter](https://github.com/meseta/quack-wiki/wiki/FC-Adapter)
-  * [Writing Adapters](https://github.com/meseta/quack-wiki/wiki/Writing-Adapters)
 * Useful Links
   * [Quack Homepage](https://quack.gmcw.dev)
   * [Quack on YYG Market](https://marketplace.yoyogames.com/publishers/5038/quack)
