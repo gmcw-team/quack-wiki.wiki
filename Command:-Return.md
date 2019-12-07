@@ -1,6 +1,8 @@
 **Syntax**
 ```
 return
+ret
+rtn
 ```
 
 **Description**
