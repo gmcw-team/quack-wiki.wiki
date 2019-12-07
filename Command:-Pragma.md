@@ -1,6 +1,7 @@
 **Syntax**
 ```
 pragma <value> <value>
+pgm <value> <value>
 ```
 
 **Description**
