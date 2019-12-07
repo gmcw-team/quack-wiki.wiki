@@ -5,6 +5,7 @@
   * [Quack Editor](https://github.com/meseta/quack-wiki/wiki/Quack-Editor)
   * [Structure](https://github.com/meseta/quack-wiki/wiki/Structure)
   * [Syntax](https://github.com/meseta/quack-wiki/wiki/Syntax)
+  * [State](https://github.com/meseta/quack-wiki/wiki/State)
   * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
   * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
   * [Reporting Bugs](https://github.com/meseta/quack-wiki/wiki/Reporting-Bugs)
