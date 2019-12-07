@@ -1,8 +1,8 @@
 **Syntax**
 ```
 option <value> <value>
-opt <value> <value>
 ```
+**Aliases:** opt
 
 **Description**
 
