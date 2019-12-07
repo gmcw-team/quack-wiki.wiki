@@ -1,7 +1,10 @@
 Quack keeps its internal state inside a ds_map. The normal contents of this ds_map are listed below. Adapters can insert other keys into the ds_map to store parsing state.
 
 # state[? "story"]
-This contains the story passed to it by `quack_state_new()`, it is possible to access passages inside here via:
+The current story being parsed. Typically this does not change during the lifetime of the state.
+
+# state[? "stories"]
+This contains all stories passed to it by `quack_state_new()`, it is possible to access other passages inside here via:
 ```
 var story = state[? "story"]
 var passages = story[? "passages"]
