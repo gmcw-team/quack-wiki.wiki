@@ -1,10 +1,15 @@
 * [Home](https://github.com/meseta/quack-wiki/wiki/Home)
 * Installation
   * [FC Adapter Demo](https://github.com/meseta/quack-wiki/wiki/FC-Adapter-Demo)
+* Usage
+  * [Quack Editor](https://github.com/meseta/quack-wiki/wiki/Quack-Editor)
+  * [Syntax](https://github.com/meseta/quack-wiki/wiki/Syntax)
+  * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
 * Commands reference
   * [Call](https://github.com/meseta/quack-wiki/wiki/Command:-Call)
   * [Comment](https://github.com/meseta/quack-wiki/wiki/Command:-Comment)
   * [Goto](https://github.com/meseta/quack-wiki/wiki/Command:-Goto)
+  * [If](https://github.com/meseta/quack-wiki/wiki/Command:-If)
   * [Import](https://github.com/meseta/quack-wiki/wiki/Command:-Import)
   * [Newline](https://github.com/meseta/quack-wiki/wiki/Command:-Newline)
   * [Option](https://github.com/meseta/quack-wiki/wiki/Command:-Option)
