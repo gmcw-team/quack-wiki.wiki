@@ -1,9 +1,8 @@
 **Syntax**
 ```
 newline
-endl
-nwl
 ```
+**Aliases:** endl, nwl
 
 **Description**
 
