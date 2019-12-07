@@ -11,7 +11,7 @@
 * Developers
   * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
   * [State](https://github.com/meseta/quack-wiki/wiki/State)
-* GML reference
+* GML functions reference
   * [quack_load](https://github.com/meseta/quack-wiki/wiki/quack_load)
   * [quack_start_conversation](https://github.com/meseta/quack-wiki/wiki/quack_start_conversation)
   * [quack_state_cleanup](https://github.com/meseta/quack-wiki/wiki/quack_load)
@@ -19,7 +19,7 @@
   * [quack_state_new](https://github.com/meseta/quack-wiki/wiki/quack_load)
   * [quack_state_set_passage](https://github.com/meseta/quack-wiki/wiki/quack_state_set_passage)
   * [quack_unload](https://github.com/meseta/quack-wiki/wiki/quack_unload)
-* Commands reference
+* Quack Commands reference
   * [Call](https://github.com/meseta/quack-wiki/wiki/Command:-Call)
   * [Comment](https://github.com/meseta/quack-wiki/wiki/Command:-Comment)
   * [Goto](https://github.com/meseta/quack-wiki/wiki/Command:-Goto)
