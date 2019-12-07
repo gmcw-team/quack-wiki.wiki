@@ -12,7 +12,9 @@ Option commands can be placed inside If blocks to create conditional branching s
 
 ```
 option "Continue" "passage_123"
+
 option generate_label() "passage_xyz"
+
 if variable == true {
   option global.passagenames[? "xyz"] "passage_secret"
 }
