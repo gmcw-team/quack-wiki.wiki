@@ -8,6 +8,14 @@
   * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
   * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
   * [Reporting Bugs](https://github.com/meseta/quack-wiki/wiki/Reporting-Bugs)
+* GML reference
+  * [quack_load](https://github.com/meseta/quack-wiki/wiki/quack_load)
+  * [quack_start_conversation](https://github.com/meseta/quack-wiki/wiki/quack_start_conversation)
+  * [quack_state_cleanup](https://github.com/meseta/quack-wiki/wiki/quack_load)
+  * [quack_state_get](https://github.com/meseta/quack-wiki/wiki/quack_state_get)
+  * [quack_state_new](https://github.com/meseta/quack-wiki/wiki/quack_load)
+  * [quack_state_set_passage](https://github.com/meseta/quack-wiki/wiki/quack_state_set_passage)
+  * [quack_unload](https://github.com/meseta/quack-wiki/wiki/quack_unload)
 * Commands reference
   * [Call](https://github.com/meseta/quack-wiki/wiki/Command:-Call)
   * [Comment](https://github.com/meseta/quack-wiki/wiki/Command:-Comment)
