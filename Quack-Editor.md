@@ -1,0 +1,1 @@
+Quack uses an [online editor](https://quack.gmcw.dev). For usage instructions, see the [quickstart](https://quack.gmcw.dev/quickstart)
