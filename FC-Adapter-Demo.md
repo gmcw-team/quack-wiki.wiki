@@ -23,3 +23,5 @@ To run the demo, drag `rm_quack_fc_demo` to the top of the list.
 
 # Step 4: Try the demo!
 At this point, the project can be run. It should launch the demo
+
+Press the E key to advance the dialogue
