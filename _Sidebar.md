@@ -3,6 +3,7 @@
   * [FC Adapter Demo](https://github.com/meseta/quack-wiki/wiki/FC-Adapter-Demo)
 * Usage
   * [Quack Editor](https://github.com/meseta/quack-wiki/wiki/Quack-Editor)
+  * [Structure](https://github.com/meseta/quack-wiki/wiki/Quack-Editor)
   * [Syntax](https://github.com/meseta/quack-wiki/wiki/Syntax)
   * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
   * [Reporting Bugs](https://github.com/meseta/quack-wiki/wiki/Reporting-Bugs)
