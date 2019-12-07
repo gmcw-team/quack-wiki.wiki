@@ -1,4 +1,4 @@
-The typical usage for quack is as follows:
+The typical usage for Quack in a GameMaker project is:
 
 # Loading Quack Data (once per game)
 At the start of the game, load the story:
