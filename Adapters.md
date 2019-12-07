@@ -1,0 +1,3 @@
+Quack is a dialogue tree system, it deals with editing dialogue, and connecting dialogue together using user-selectable options, or logic. Quack does not deal with displaying dialogue in the game. Instead, Quack uses Adapters (actually a script resource) to pass on the parsed dialogue and options to a dialogue display system.
+
+Quack comes with an officially supported adapter for FC's Dialogue System, but additional adapters can be written to allow Quack to use other dialogue systems.
