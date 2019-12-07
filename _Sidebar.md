@@ -8,8 +8,8 @@
   * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
   * [Reporting Bugs](https://github.com/meseta/quack-wiki/wiki/Reporting-Bugs)
 * Developers
-  * [State](https://github.com/meseta/quack-wiki/wiki/State)
   * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
+  * [State](https://github.com/meseta/quack-wiki/wiki/State)
 * GML reference
   * [quack_load](https://github.com/meseta/quack-wiki/wiki/quack_load)
   * [quack_start_conversation](https://github.com/meseta/quack-wiki/wiki/quack_start_conversation)
