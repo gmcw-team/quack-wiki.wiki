@@ -8,18 +8,6 @@
   * [Exporting](https://github.com/meseta/quack-wiki/wiki/Exporting)
   * [GML](https://github.com/meseta/quack-wiki/wiki/GML)
   * [Reporting Bugs](https://github.com/meseta/quack-wiki/wiki/Reporting-Bugs)
-* Developers
-  * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
-  * [State](https://github.com/meseta/quack-wiki/wiki/State)
-* GML functions reference
-  * [quack_load](https://github.com/meseta/quack-wiki/wiki/quack_load)
-  * [quack_start_conversation](https://github.com/meseta/quack-wiki/wiki/quack_start_conversation)
-  * [quack_state_cleanup](https://github.com/meseta/quack-wiki/wiki/quack_load)
-  * [quack_state_get](https://github.com/meseta/quack-wiki/wiki/quack_state_get)
-  * [quack_state_new](https://github.com/meseta/quack-wiki/wiki/quack_load)
-  * [quack_state_get_passage](https://github.com/meseta/quack-wiki/wiki/quack_state_get_passage)
-  * [quack_state_set_passage](https://github.com/meseta/quack-wiki/wiki/quack_state_set_passage)
-  * [quack_unload](https://github.com/meseta/quack-wiki/wiki/quack_unload)
 * Quack Commands reference
   * [Call](https://github.com/meseta/quack-wiki/wiki/Command:-Call)
   * [Comment](https://github.com/meseta/quack-wiki/wiki/Command:-Comment)
@@ -32,6 +20,19 @@
   * [Return](https://github.com/meseta/quack-wiki/wiki/Command:-Return)
   * [Say](https://github.com/meseta/quack-wiki/wiki/Command:-Say)
   * [Set](https://github.com/meseta/quack-wiki/wiki/Command:-Set)
+
+* Developers
+  * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
+  * [State](https://github.com/meseta/quack-wiki/wiki/State)
+* GML functions reference
+  * [quack_load](https://github.com/meseta/quack-wiki/wiki/quack_load)
+  * [quack_start_conversation](https://github.com/meseta/quack-wiki/wiki/quack_start_conversation)
+  * [quack_state_cleanup](https://github.com/meseta/quack-wiki/wiki/quack_load)
+  * [quack_state_get](https://github.com/meseta/quack-wiki/wiki/quack_state_get)
+  * [quack_state_new](https://github.com/meseta/quack-wiki/wiki/quack_load)
+  * [quack_state_get_passage](https://github.com/meseta/quack-wiki/wiki/quack_state_get_passage)
+  * [quack_state_set_passage](https://github.com/meseta/quack-wiki/wiki/quack_state_set_passage)
+  * [quack_unload](https://github.com/meseta/quack-wiki/wiki/quack_unload)
 * Adapters reference
   * [FC Adapter](https://github.com/meseta/quack-wiki/wiki/FC-Adapter)
 * Useful Links
