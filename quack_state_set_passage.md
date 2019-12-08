@@ -4,6 +4,7 @@ quack_state_set_passage(quack_state, passage)
 ```
 
 _quack_state_: The quack state ds_map to set the passage in
+
 _passage_: The passage name to set
 
 Returns: n/a
