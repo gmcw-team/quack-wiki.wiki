@@ -20,7 +20,6 @@
   * [Return](https://github.com/meseta/quack-wiki/wiki/Command:-Return)
   * [Say](https://github.com/meseta/quack-wiki/wiki/Command:-Say)
   * [Set](https://github.com/meseta/quack-wiki/wiki/Command:-Set)
-
 * Developers
   * [Adapters](https://github.com/meseta/quack-wiki/wiki/Adapters)
   * [State](https://github.com/meseta/quack-wiki/wiki/State)
