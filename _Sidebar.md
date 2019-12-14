@@ -15,6 +15,7 @@
   * [If](https://github.com/meseta/quack-wiki/wiki/Command:-If)
   * [Import](https://github.com/meseta/quack-wiki/wiki/Command:-Import)
   * [Newline](https://github.com/meseta/quack-wiki/wiki/Command:-Newline)
+  * [Newpage](https://github.com/meseta/quack-wiki/wiki/Command:-Newpage)
   * [Option](https://github.com/meseta/quack-wiki/wiki/Command:-Option)
   * [Pragma](https://github.com/meseta/quack-wiki/wiki/Command:-Pragma)
   * [Return](https://github.com/meseta/quack-wiki/wiki/Command:-Return)
