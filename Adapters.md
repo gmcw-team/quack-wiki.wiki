@@ -36,6 +36,9 @@ This is triggered when the dialogue encounters a `say` command. The parsed strin
 
 Any variables, or function calls are already evaluated by the time this action is triggered, thus argument[2] should always be the value literal to be displayed (though there is no guarantee that it is a string).
 
+## QUACK.newpage
+This is triggered when the dialogue encounters a `newpage` command. It is up to the adapter how to handle paging
+
 ## QUACK.option
 This is triggered when the dialogue encounters an `option` command. The option label is passed as argument[2] and the passage name is passed as argument[3].  As with the above, these arguments are already evaluated and should be value literals.
 
