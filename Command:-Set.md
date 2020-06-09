@@ -13,3 +13,7 @@ set foo[? "abc"] = "def"
 set bar[# 1, 9] = xyz()
 set global.val = undefined
 ```
+
+**Implementation**
+Internally the `set` command implements `variable_instance_set()` to set variables
+Internally the `set` command implements `script_execute(asset_get_index())` to execute functions
