@@ -16,5 +16,5 @@ set global.val = undefined
 
 **Implementation**
 
-Internally the `set` command implements `variable_instance_set()` to set variable and implements `script_execute(asset_get_index())` to execute functions
+Internally the `set` command implements `variable_instance_set()` to set variable and implements `script_execute(asset_get_index())` to execute functions.
 In practice that means you'll have to create wrapper functions to use gamemaker's built in functions.
