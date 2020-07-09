@@ -12,14 +12,14 @@ The support status could be one of the following values:
 
 Feature list correct as of Tiled 1.4
 
-|Category|Feature|Support Status|Notes|
+|Category|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Feature&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Support&nbsp;Status|Notes|
 |---|---|---|---|
 |**Layers**|Tile Layers|Yes|   |
 ||Object Layers|Yes|   |
 ||Image Layers|No|   |
 ||Group Layers|Yes|   |
 ||Object Layers|Yes|   |
-||Layer Tinting|No effect|   |
+|**Layer Properties**|Layer Tinting|No effect|   |
 |**Objects**|Rectangles|See note|Rectangles become instances if the `name` matches an object in GM. Origin is **top left** of rectangle|
 ||Point|See note|Points become instances if the `name` matches an object in GM|
 ||Ellipse|See note|Ellipses become instances if the `name` matches an object in GM|
@@ -27,8 +27,18 @@ Feature list correct as of Tiled 1.4
 ||Polyline|See note|Polylines become instances if the `name` matches an object in GM|
 ||Tile|See note|Tiles become instances if the `name` matches an object in GM. The assigned tile is ignored. Origin is **bottom left** by default|
 ||Text|No effect|   |
-||Object Size|No effect|  |
-||Object Rotation|No effect|   |
-||Object Stacking Order|No effect| |
-||Object flipping|No effect|   |
+|**Object Properties**|Size|No effect|  |
+||Rotation|No effect|   |
+||Stacking Order|No effect| |
+||flipping|No effect|   |
 ||Connected Objects|No effect|Quack assigns the Tiled ID to an instance variable `tiled_id`. Quack does not provide any object connecting, but it can be implemented by checking the custom property value against other objects' `tiled_id`|
+|**Tilesets**|Tileset Based on Image|Yes|   |
+||Tileset Based on Collection of Images|No|   |
+|**Tileset Properties**|Name |See note|Quack uses the tileset's Name property to determine which GMS2 tileset resource is used, tileset name must therefore match the resource name in the GMS2 project. Quack's GMS2 project sync will create this for you|
+||Object Alignment|See note|Quack will place the object at the origin specified. The assigned sprite's origin should match Object Alignment setting for alignment to be appear correct|
+||Drawing Offset|No|   |
+||Background Color|No effect|   |
+||Orientation|No|Only `Orthogonal` supported|
+||Columns|See note|Must match columns in GMS2 tileset resource|
+||Image|See note|While a different image can be used to the GMS2 project, it would be a weird choice. Ideally use the same image as used in the GMS2 project. Quack's GMS2 project sync will use the sprite png from the project directly in Tiled|
+||
