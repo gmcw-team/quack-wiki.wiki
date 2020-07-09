@@ -1,4 +1,4 @@
-Quack is a **Dialogue Tree System** and **Tiled Loader** built to work with **GameMaker Studio 2**
+Quack is a **Dialogue Tree System** and **Tilemap Loader** built to work with **GameMaker Studio 2**
 
 ## Quack Dialogue
 Quack Dialogue simplifies managing branching dialogue trees for your GMS2 game. It provides an online dialogue editor [online editor](https://quack.games/), that can be used to write dialogue and arrange how the passage branch; and a GML extension that reads the passage data. Quack is great for building visual novels in GameMaker or complex branching dialogue trees in RPG games in GameMaker.
