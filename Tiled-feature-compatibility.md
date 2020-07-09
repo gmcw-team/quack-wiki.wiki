@@ -41,4 +41,13 @@ Feature list correct as of Tiled 1.4
 ||Orientation|No|Only `Orthogonal` supported|
 ||Columns|See note|Must match columns in GMS2 tileset resource|
 ||Image|See note|While a different image can be used to the GMS2 project, it would be a weird choice. Ideally use the same image as used in the GMS2 project. Quack's GMS2 project sync will use the sprite png from the project directly in Tiled|
-||
+|**Tile Properties**|Type|See Note|Setting Type will cause Tile Objects to have their `Type` property set, quack will set the `type` instance variable accordingly, this has no other effect; the variable is provided for you (the game dev) to use as you wish|
+||Collisions|No effect||
+||Animation|No effect||
+|**Custom Properties**|bool|Yes||
+||color|See note|Colors will translate to GMS2 BGR color values, the alpha channel will be ignored|
+||file|See note|This will become a string of the file path, the file is not uploaded, no special handling is provided for files|
+||float|Yes||
+||int|Yes||
+||object|See note|This will become an integer|
+||string|Yes||
