@@ -14,6 +14,12 @@ Feature list correct as of Tiled 1.4
 
 |Category|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Feature&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Support&nbsp;Status|Notes|
 |---|---|---|---|
+|**Map Properties**|Orientation|See note|Only `Orthoganal` supported|
+||Tile Layer format|See note|Only `Base64 (zlib compressed)` supported|
+||Tile render order|See note|Only `Right Dow` supported|
+||Fixed Map size|Yes|   |
+||Infinite Map size|Yes|Turning on Infinite maps will enable chunk loading mode|
+||Tile size|See note|Tile size should be the same across all tilesets used. Unexpected behaviour can result otherwise|
 |**Layers**|Tile Layers|Yes|   |
 ||Object Layers|Yes|   |
 ||Image Layers|No|   |
@@ -51,3 +57,5 @@ Feature list correct as of Tiled 1.4
 ||int|Yes||
 ||object|See note|This will become an integer|
 ||string|Yes||
+|**Infinite Maps**|Infinite Maps|Yes|Using infinite maps will turn on the chunk loading mode in Quack|
+|**Worlds**|Worlds|No||
