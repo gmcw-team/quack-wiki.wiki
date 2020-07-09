@@ -6,7 +6,9 @@ The support status could be one of the following values:
 
 **No**: This feature is not supported at this time by either Quack or GameMaker, you should not use this feature as it may cause problems or unexpected behaviour
 
-**No effect**: This feature is not supported at this time by either Quack or GameMaker, however, using this feature is likely safe and will have no effect/simply be ignored by Quack or GameMaker|
+**No effect**: This feature is not supported at this time by either Quack or GameMaker, however, using this feature is likely safe and will have no effect/simply be ignored by Quack or GameMaker
+
+**See note**: This feature may be implemented or used in a non-standard way, see notes column for more details.
 
 Feature list correct as of Tiled 1.4
 
@@ -18,4 +20,15 @@ Feature list correct as of Tiled 1.4
 ||Group Layers|Yes|   |
 ||Object Layers|Yes|   |
 ||Layer Tinting|No effect|   |
-
+|**Objects**|Rectangles|See note|Rectangles become instances if the `name` matches an object in GM. Origin is **top left** of rectangle|
+||Point|See note|Points become instances if the `name` matches an object in GM|
+||Ellipse|See note|Ellipses become instances if the `name` matches an object in GM|
+||Polygon|See note|Polygons become instances if the `name` matches an object in GM|
+||Polyline|See note|Polylines become instances if the `name` matches an object in GM|
+||Tile|See note|Tiles become instances if the `name` matches an object in GM. The assigned tile is ignored. Origin is **bottom left** by default|
+||Text|No effect|   |
+||Object Size|No effect|  |
+||Object Rotation|No effect|   |
+||Object Stacking Order|No effect| |
+||Object flipping|No effect|   |
+||Connected Objects|No effect|Quack assigns the Tiled ID to an instance variable `tiled_id`. Quack does not provide any object connecting, but it can be implemented by checking the custom property value against other objects' `tiled_id`|
